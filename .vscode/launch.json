@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "AccessModifiers",
+      "request": "launch",
+      "mainClass": "AccessModifiers",
+      "projectName": "javafile_4faae266"
+    },
+    {
+      "type": "java",
+      "name": "ArrayP1",
+      "request": "launch",
+      "mainClass": "ArrayP1",
+      "projectName": "javafile_4faae266"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/HP/javafile",
+      "program": "c:/Users/HP/javafile/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
